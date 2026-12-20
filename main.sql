@@ -1,15 +1,15 @@
--- CREATE TABLE departments(
---     department_id SERIAL PRIMARY KEY, 
---     deparment_name VARCHAR(50) NOT NULL
--- );
+CREATE TABLE departments(
+    department_id SERIAL PRIMARY KEY, 
+    deparment_name VARCHAR(50) NOT NULL
+);
 
--- INSERT INTO departments(deparment_name)
--- VALUES
--- ('Sales')
--- ('Support')
--- ('Warehouse');
+INSERT INTO departments(deparment_name)
+VALUES
+('Sales')
+('Support')
+('Warehouse');
 
--- SELECT * FROM departments;
+SELECT * FROM departments;
 
 CREATE TABLE employee(
     employee_id SERIAL PRIMARY KEY,
